@@ -1,5 +1,5 @@
 # Release notes
 
-Release status: approved
+Release status: reviewed and approved
 
 - Initial task priority utility.
