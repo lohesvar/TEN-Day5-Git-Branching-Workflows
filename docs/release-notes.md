@@ -1,5 +1,5 @@
 # Release notes
 
-Release status: draft
+Release status: approved
 
 - Initial task priority utility.
